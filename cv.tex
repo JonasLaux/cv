@@ -1,72 +1,72 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=0.57in,top=0.52in,bottom=0.52in]{geometry}
+\usepackage[margin=0.65in,top=0.58in,bottom=0.58in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
 \usepackage{xcolor}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{microtype}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\setlist[itemize]{leftmargin=1.2em,nosep,topsep=1pt,label=\textbullet}
+\setlist[itemize]{leftmargin=1.2em,nosep,topsep=2pt,label=\textbullet}
 \titleformat{\section}{\bfseries\normalsize}{}{0pt}{}[\vspace{-5pt}\rule{\linewidth}{0.35pt}]
-\titlespacing*{\section}{0pt}{6pt}{3pt}
-\newcommand{\role}[3]{\textbf{#1} \textit{#2}\hfill\textit{#3}\par}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\newcommand{\role}[2]{\textit{#1}\hfill\textit{#2}\par}
 \begin{document}
 \begin{center}
 {\LARGE\bfseries Jonas Laux, M.Sc.}\\[-1pt]
-Staff Software Engineer \textbar{} AI Agents \textbar{} Cloud \& Data Platforms\\[1pt]
+Staff Software Engineer \textbar{} Full-Stack \& Cloud Platforms \textbar{} AI Products\\[2pt]
 Vienna, Austria \textbar{} \href{mailto:me@jonas-laux.com}{me@jonas-laux.com} \textbar{} +43 681 819 4310 \textbar{} \href{https://www.linkedin.com/in/jonas-laux}{LinkedIn} \textbar{} \href{https://github.com/JonasLaux}{GitHub}
 \end{center}
 \vspace{-8pt}
 \section*{Profile}
-Staff engineer building enterprise AI agents, production platforms and cloud-native data products. Experience across agent runtimes, full-stack applications, multi-cloud architecture and large-scale data processing; previously co-founded software for hospital workflows.
+Staff software engineer building full-stack products, cloud infrastructure and data platforms. Combines hands-on engineering with technical ownership and cross-team adoption of AI-driven development.
+
 \section*{Experience}
-\role{Staff Software Engineer}{\href{https://bobsled.co}{Bobsled}}{Sep 2026--Present}
+\textbf{\href{https://bobsled.co}{Bobsled}}\par
+\role{Staff Software Engineer}{Sep 2026--Present}
+\role{Senior Software Engineer}{Apr 2024--Sep 2026}
 \begin{itemize}
-\item Build and operate an enterprise AI platform: durable agent execution, shared tool contracts and failure recovery across web, CLI, API, Slack and MCP surfaces.
-\item Strengthen tenant isolation, access controls and observability; build product-health and cost telemetry and automate customer provisioning and deployments with Pulumi.
-\item Help move engineering toward agent-driven development with Claude Code, Cursor and Codex in isolated worktrees, using specs, reusable context, review and live verification.
+\item Build an enterprise AI product for paying design partners, with durable agent execution, failure recovery, tenant isolation and web/API/MCP interfaces.
+\item Lead the AI team's technical stack and agent workflows as its sole infrastructure/SRE owner, with observability, automated provisioning and auditor-accepted SOC 2 development controls.
+\item Built TypeScript/React applications, event-driven services and Spark/Iceberg data pipelines across GCP, AWS and Azure.
+\item Drove AI-native development across engineering teams by making a large monorepo agent-ready and establishing shared development practices.
 \end{itemize}
-\vspace{2pt}
-\role{Senior Software Engineer}{Bobsled}{Apr 2024--Sep 2026}
+\vspace{5pt}
+\textbf{\href{https://anyline.com}{Anyline}}\par
+\role{Senior Cloud Architect}{May 2022--Apr 2024}
+\role{Cloud Architect}{May 2021--Jan 2022}
+\role{Full Stack Developer}{Mar 2016--May 2021}
 \begin{itemize}
-\item Shipped enterprise agents with Claude and LangGraph; contributed to the newer Eve-based agent platform.
-\item Built TypeScript/React applications and event-driven services across GCP, AWS and Azure; delivered Spark/Iceberg pipelines spanning BigQuery, Snowflake and Databricks.
-\item Automated infrastructure and delivery with Terraform/CDKTF, Pulumi, Cypress, Vitest, Playwright and GitHub Actions.
+\item Unlocked adoption among customers facing integration barriers by building Anyline's API product end to end and extending its SDK offering.
+\item Enabled usage-based billing and informed sales decisions by building and operating company-wide cloud and data infrastructure processing millions of images and scan events daily.
+\item Designed Kubernetes and serverless architectures for ML and data workloads and ISO requirements; advised engineering teams on cloud architecture and delivery.
 \end{itemize}
-\vspace{2pt}
-\role{Senior Cloud Architect}{\href{https://anyline.com}{Anyline}}{May 2022--Apr 2024}
+\vspace{5pt}
+\textbf{\href{https://www.oebb.at/}{\"OBB}}\par
+\role{Technical Architect}{Jan--Apr 2022}
 \begin{itemize}
-\item Designed infrastructure as code for ISO compliance and scalable operations; implemented Kubernetes and serverless workloads for data lakes and ML pipelines.
-\item Advised engineering teams on cloud architecture, code quality and delivery processes.
+\item Supported on-premises-to-Azure migration and feature architecture.
+\item Secured budget and engineering time for cross-team standardization.
 \end{itemize}
-\vspace{2pt}
-\role{Technical Architect}{\href{https://www.oebb.at/}{\"OBB}}{Jan--Apr 2022}
+\vspace{5pt}
+\textbf{Apollon OG}\par
+\role{Co-Founder \& Managing Director}{May 2019--Aug 2021}
 \begin{itemize}
-\item Supported on-premises-to-Azure migration; developed feature architectures and shaped the technical roadmap with the engineering team.
+\item Built healthcare software for oncology workflows and co-authored a published pilot study on prostate cancer screening.
 \end{itemize}
-\vspace{2pt}
-\role{Cloud Architect}{Anyline}{May 2021--Jan 2022}
-\begin{itemize}
-\item Translated business requirements into architecture across GCP, Azure, AWS and IBM Cloud; built Kubernetes/OpenShift services and high-volume ML data infrastructure.
-\end{itemize}
-\vspace{2pt}
-\role{Full Stack Developer}{Anyline}{Mar 2016--May 2021}
-\begin{itemize}
-\item Designed on-premises and cloud software; built microservices, databases and cross-platform apps, and led internal tooling projects.
-\end{itemize}
-\vspace{2pt}
-\role{Co-Founder \& Software Engineer}{Apollon OG}{May 2019--Aug 2021}
-\begin{itemize}
-\item Built software to improve hospital workflows in oncology; co-authored a pilot study on structured data acquisition in prostate cancer screening.
-\end{itemize}
-\vspace{2pt}
-\textbf{Earlier:} Backend Developer, ImmoWire (2015); Web Developer, Kutech (2014) and kaufhaus.com (2012--2013).
+\vspace{5pt}
+\textbf{Earlier:} Backend and web roles at ImmoWire (2015), Kutech (2014) and kaufhaus.com (\mbox{2012--2013}).
+
+\section*{Selected Technologies}
+TypeScript, Python, React, Next.js/Remix \textbar{} AI agents, MCP, Claude, LangGraph\\
+GCP, AWS, Azure \textbar{} Kubernetes, Terraform, Pulumi \textbar{} Spark, Iceberg
+
 \section*{Education \& Publication}
-M.Sc., Media Informatics, University of Vienna (2018) \textbar{} B.Sc., Media Informatics, Technische Hochschule Mittelhessen (2013).\\
+M.Sc., Media Informatics, University of Vienna (2018)\\
+B.Sc., Media Informatics, Technische Hochschule Mittelhessen (2013)\\[2pt]
 \href{https://www.researchgate.net/publication/354259954_Toward_a_Platform_for_Structured_Data_Acquisition_in_Oncology_A_Pilot_Study_on_Prostate_Cancer_Screening}{Toward a Platform for Structured Data Acquisition in Oncology: A Pilot Study on Prostate Cancer Screening} (2021).
 \end{document}
